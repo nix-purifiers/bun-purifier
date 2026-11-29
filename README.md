@@ -2,8 +2,7 @@
 
 bun-purifier keeps Bun's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 bun still resolves the project and writes `bun.lock`, and Nix reads
 `bun.lock` itself: every package with its URL and integrity hash. Nix
